@@ -1,0 +1,393 @@
+2026-03-12 12:27:56.174 [main] INFO  com.galaxyai.listeners.TestNGListener - ╔══════════════════════════════════════════════════════╗
+2026-03-12 12:27:56.178 [main] INFO  com.galaxyai.listeners.TestNGListener -   SUITE STARTED: Galaxy.ai Cucumber-TestNG Suite
+2026-03-12 12:27:56.178 [main] INFO  com.galaxyai.listeners.TestNGListener - ╚══════════════════════════════════════════════════════╝
+2026-03-12 12:27:56.179 [main] INFO  com.galaxyai.listeners.TestNGListener - ── Test Context START: Galaxy.ai Automation Tests
+2026-03-12 12:27:56.358 [main] INFO  com.galaxyai.listeners.TestNGListener - ▶ TEST START  : runScenario
+2026-03-12 12:27:56.411 [main] INFO  com.galaxyai.hooks.Hooks - ===== SCENARIO START: [Verify the browser page title matches expected value] =====
+2026-03-12 12:27:56.412 [main] INFO  com.galaxyai.framework.config.ConfigReader - config.properties loaded successfully
+2026-03-12 12:27:56.412 [main] INFO  com.galaxyai.framework.driver.DriverManager - Initialising chrome driver (headless=false)
+2026-03-12 12:27:57.129 [main] INFO  io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 145.0.7632.117 (resolved driver for Chrome 145)
+2026-03-12 12:27:57.136 [main] INFO  io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as /Users/vishalagarwal/.cache/selenium/chromedriver/mac-arm64/145.0.7632.117/chromedriver
+2026-03-12 12:27:58.962 [main] INFO  com.galaxyai.framework.driver.DriverManager - chrome driver initialised successfully on thread: main
+2026-03-12 12:27:58.971 [main] INFO  com.galaxyai.pages.HomePage - Opening Galaxy.ai homepage
+2026-03-12 12:27:58.971 [main] INFO  com.galaxyai.pages.HomePage - Navigating to: https://galaxy.ai/
+2026-03-12 12:27:59.966 [main] INFO  com.galaxyai.pages.HomePage - Page title: 'Galaxy.ai - The #1 All-in-One AI Platform'
+2026-03-12 12:27:59.971 [main] INFO  com.galaxyai.pages.HomePage - Page title: 'Galaxy.ai - The #1 All-in-One AI Platform'
+2026-03-12 12:27:59.972 [main] INFO  com.galaxyai.hooks.Hooks - ===== SCENARIO PASSED: [Verify the browser page title matches expected value] =====
+2026-03-12 12:28:00.059 [main] INFO  com.galaxyai.framework.driver.DriverManager - WebDriver quit and removed from ThreadLocal on thread: main
+2026-03-12 12:28:00.060 [main] INFO  com.galaxyai.listeners.TestNGListener - ✅ TEST PASSED : runScenario (3703ms)
+2026-03-12 12:28:00.061 [main] INFO  com.galaxyai.listeners.TestNGListener - ▶ TEST START  : runScenario
+2026-03-12 12:28:00.063 [main] INFO  com.galaxyai.hooks.Hooks - ===== SCENARIO START: [Verify the H1 heading text on the homepage] =====
+2026-03-12 12:28:00.063 [main] INFO  com.galaxyai.framework.driver.DriverManager - Initialising chrome driver (headless=false)
+2026-03-12 12:28:00.066 [main] INFO  io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 145.0.7632.117 (resolved driver for Chrome 145)
+2026-03-12 12:28:00.068 [main] INFO  io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as /Users/vishalagarwal/.cache/selenium/chromedriver/mac-arm64/145.0.7632.117/chromedriver
+2026-03-12 12:28:00.664 [main] INFO  com.galaxyai.framework.driver.DriverManager - chrome driver initialised successfully on thread: main
+2026-03-12 12:28:00.665 [main] INFO  com.galaxyai.pages.HomePage - Opening Galaxy.ai homepage
+2026-03-12 12:28:00.665 [main] INFO  com.galaxyai.pages.HomePage - Navigating to: https://galaxy.ai/
+2026-03-12 12:28:01.735 [main] INFO  com.galaxyai.pages.HomePage - Page title: 'Galaxy.ai - The #1 All-in-One AI Platform'
+2026-03-12 12:28:01.736 [main] DEBUG com.galaxyai.pages.HomePage - Waiting for element to be visible: By.cssSelector: h1 div.text-4xl
+2026-03-12 12:28:02.138 [main] DEBUG com.galaxyai.pages.HomePage - getText(By.cssSelector: h1 div.text-4xl) => 'Every AI You Need.'
+2026-03-12 12:28:02.139 [main] INFO  com.galaxyai.hooks.Hooks - ===== SCENARIO PASSED: [Verify the H1 heading text on the homepage] =====
+2026-03-12 12:28:02.229 [main] INFO  com.galaxyai.framework.driver.DriverManager - WebDriver quit and removed from ThreadLocal on thread: main
+2026-03-12 12:28:02.229 [main] INFO  com.galaxyai.listeners.TestNGListener - ✅ TEST PASSED : runScenario (2168ms)
+2026-03-12 12:28:02.230 [main] INFO  com.galaxyai.listeners.TestNGListener - ▶ TEST START  : runScenario
+2026-03-12 12:28:02.232 [main] INFO  com.galaxyai.hooks.Hooks - ===== SCENARIO START: [Verify "Get started for free" button is visible] =====
+2026-03-12 12:28:02.232 [main] INFO  com.galaxyai.framework.driver.DriverManager - Initialising chrome driver (headless=false)
+2026-03-12 12:28:02.235 [main] INFO  io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 145.0.7632.117 (resolved driver for Chrome 145)
+2026-03-12 12:28:02.237 [main] INFO  io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as /Users/vishalagarwal/.cache/selenium/chromedriver/mac-arm64/145.0.7632.117/chromedriver
+2026-03-12 12:28:02.599 [main] INFO  com.galaxyai.framework.driver.DriverManager - chrome driver initialised successfully on thread: main
+2026-03-12 12:28:02.599 [main] INFO  com.galaxyai.pages.HomePage - Opening Galaxy.ai homepage
+2026-03-12 12:28:02.600 [main] INFO  com.galaxyai.pages.HomePage - Navigating to: https://galaxy.ai/
+2026-03-12 12:28:03.817 [main] INFO  com.galaxyai.pages.HomePage - Page title: 'Galaxy.ai - The #1 All-in-One AI Platform'
+2026-03-12 12:28:03.824 [main] INFO  com.galaxyai.pages.HomePage - Checking 'Get started for free' button visibility
+2026-03-12 12:28:04.248 [main] INFO  com.galaxyai.hooks.Hooks - ===== SCENARIO PASSED: [Verify "Get started for free" button is visible] =====
+2026-03-12 12:28:04.332 [main] INFO  com.galaxyai.framework.driver.DriverManager - WebDriver quit and removed from ThreadLocal on thread: main
+2026-03-12 12:28:04.333 [main] INFO  com.galaxyai.listeners.TestNGListener - ✅ TEST PASSED : runScenario (2103ms)
+2026-03-12 12:28:04.333 [main] INFO  com.galaxyai.listeners.TestNGListener - ▶ TEST START  : runScenario
+2026-03-12 12:28:04.335 [main] INFO  com.galaxyai.hooks.Hooks - ===== SCENARIO START: [Verify pricing text is visible alongside the CTA] =====
+2026-03-12 12:28:04.335 [main] INFO  com.galaxyai.framework.driver.DriverManager - Initialising chrome driver (headless=false)
+2026-03-12 12:28:04.338 [main] INFO  io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 145.0.7632.117 (resolved driver for Chrome 145)
+2026-03-12 12:28:04.340 [main] INFO  io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as /Users/vishalagarwal/.cache/selenium/chromedriver/mac-arm64/145.0.7632.117/chromedriver
+2026-03-12 12:28:04.864 [main] INFO  com.galaxyai.framework.driver.DriverManager - chrome driver initialised successfully on thread: main
+2026-03-12 12:28:04.864 [main] INFO  com.galaxyai.pages.HomePage - Opening Galaxy.ai homepage
+2026-03-12 12:28:04.864 [main] INFO  com.galaxyai.pages.HomePage - Navigating to: https://galaxy.ai/
+2026-03-12 12:28:06.077 [main] INFO  com.galaxyai.pages.HomePage - Page title: 'Galaxy.ai - The #1 All-in-One AI Platform'
+2026-03-12 12:28:06.096 [main] WARN  com.galaxyai.hooks.Hooks - Step FAILED in scenario: [Verify pricing text is visible alongside the CTA] - capturing screenshot
+2026-03-12 12:28:06.584 [main] ERROR com.galaxyai.hooks.Hooks - ===== SCENARIO FAILED: [Verify pricing text is visible alongside the CTA] =====
+2026-03-12 12:28:06.825 [main] INFO  com.galaxyai.framework.driver.DriverManager - WebDriver quit and removed from ThreadLocal on thread: main
+2026-03-12 12:28:06.826 [main] ERROR com.galaxyai.listeners.TestNGListener - ❌ TEST FAILED : runScenario (2493ms)
+2026-03-12 12:28:06.826 [main] ERROR com.galaxyai.listeners.TestNGListener -    Cause: Pricing text 'Just $15/month' should be visible on homepage. expected [true] but found [false]
+2026-03-12 12:28:06.827 [main] INFO  com.galaxyai.listeners.TestNGListener - ▶ TEST START  : runScenario
+2026-03-12 12:28:06.829 [main] INFO  com.galaxyai.hooks.Hooks - ===== SCENARIO START: [Verify App Store and Google Play download links are present] =====
+2026-03-12 12:28:06.829 [main] INFO  com.galaxyai.framework.driver.DriverManager - Initialising chrome driver (headless=false)
+2026-03-12 12:28:06.832 [main] INFO  io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 145.0.7632.117 (resolved driver for Chrome 145)
+2026-03-12 12:28:06.833 [main] INFO  io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as /Users/vishalagarwal/.cache/selenium/chromedriver/mac-arm64/145.0.7632.117/chromedriver
+2026-03-12 12:28:07.278 [main] INFO  com.galaxyai.framework.driver.DriverManager - chrome driver initialised successfully on thread: main
+2026-03-12 12:28:07.279 [main] INFO  com.galaxyai.pages.HomePage - Opening Galaxy.ai homepage
+2026-03-12 12:28:07.279 [main] INFO  com.galaxyai.pages.HomePage - Navigating to: https://galaxy.ai/
+2026-03-12 12:28:12.089 [main] INFO  com.galaxyai.pages.HomePage - Page title: 'Galaxy.ai - The #1 All-in-One AI Platform'
+2026-03-12 12:28:12.114 [main] INFO  com.galaxyai.hooks.Hooks - ===== SCENARIO PASSED: [Verify App Store and Google Play download links are present] =====
+2026-03-12 12:28:12.209 [main] INFO  com.galaxyai.framework.driver.DriverManager - WebDriver quit and removed from ThreadLocal on thread: main
+2026-03-12 12:28:12.210 [main] INFO  com.galaxyai.listeners.TestNGListener - ✅ TEST PASSED : runScenario (5383ms)
+2026-03-12 12:28:12.210 [main] INFO  com.galaxyai.listeners.TestNGListener - ▶ TEST START  : runScenario
+2026-03-12 12:28:12.214 [main] INFO  com.galaxyai.hooks.Hooks - ===== SCENARIO START: [Verify AI model "GPT" is displayed in the model carousel] =====
+2026-03-12 12:28:12.214 [main] INFO  com.galaxyai.framework.driver.DriverManager - Initialising chrome driver (headless=false)
+2026-03-12 12:28:12.216 [main] INFO  io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 145.0.7632.117 (resolved driver for Chrome 145)
+2026-03-12 12:28:12.217 [main] INFO  io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as /Users/vishalagarwal/.cache/selenium/chromedriver/mac-arm64/145.0.7632.117/chromedriver
+2026-03-12 12:28:12.807 [main] INFO  com.galaxyai.framework.driver.DriverManager - chrome driver initialised successfully on thread: main
+2026-03-12 12:28:12.808 [main] INFO  com.galaxyai.pages.HomePage - Opening Galaxy.ai homepage
+2026-03-12 12:28:12.808 [main] INFO  com.galaxyai.pages.HomePage - Navigating to: https://galaxy.ai/
+2026-03-12 12:28:13.994 [main] INFO  com.galaxyai.pages.HomePage - Page title: 'Galaxy.ai - The #1 All-in-One AI Platform'
+2026-03-12 12:28:13.998 [main] INFO  com.galaxyai.pages.HomePage - Checking model 'GPT' in carousel
+2026-03-12 12:28:14.717 [main] INFO  com.galaxyai.hooks.Hooks - ===== SCENARIO PASSED: [Verify AI model "GPT" is displayed in the model carousel] =====
+2026-03-12 12:28:14.805 [main] INFO  com.galaxyai.framework.driver.DriverManager - WebDriver quit and removed from ThreadLocal on thread: main
+2026-03-12 12:28:14.806 [main] INFO  com.galaxyai.listeners.TestNGListener - ✅ TEST PASSED : runScenario (2595ms)
+2026-03-12 12:28:14.806 [main] INFO  com.galaxyai.listeners.TestNGListener - ▶ TEST START  : runScenario
+2026-03-12 12:28:14.807 [main] INFO  com.galaxyai.hooks.Hooks - ===== SCENARIO START: [Verify AI model "Claude" is displayed in the model carousel] =====
+2026-03-12 12:28:14.807 [main] INFO  com.galaxyai.framework.driver.DriverManager - Initialising chrome driver (headless=false)
+2026-03-12 12:28:14.810 [main] INFO  io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 145.0.7632.117 (resolved driver for Chrome 145)
+2026-03-12 12:28:14.811 [main] INFO  io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as /Users/vishalagarwal/.cache/selenium/chromedriver/mac-arm64/145.0.7632.117/chromedriver
+2026-03-12 12:28:15.187 [main] INFO  com.galaxyai.framework.driver.DriverManager - chrome driver initialised successfully on thread: main
+2026-03-12 12:28:15.188 [main] INFO  com.galaxyai.pages.HomePage - Opening Galaxy.ai homepage
+2026-03-12 12:28:15.188 [main] INFO  com.galaxyai.pages.HomePage - Navigating to: https://galaxy.ai/
+2026-03-12 12:28:16.817 [main] INFO  com.galaxyai.pages.HomePage - Page title: 'Galaxy.ai - The #1 All-in-One AI Platform'
+2026-03-12 12:28:16.818 [main] INFO  com.galaxyai.pages.HomePage - Checking model 'Claude' in carousel
+2026-03-12 12:28:17.289 [main] INFO  com.galaxyai.hooks.Hooks - ===== SCENARIO PASSED: [Verify AI model "Claude" is displayed in the model carousel] =====
+2026-03-12 12:28:17.380 [main] INFO  com.galaxyai.framework.driver.DriverManager - WebDriver quit and removed from ThreadLocal on thread: main
+2026-03-12 12:28:17.381 [main] INFO  com.galaxyai.listeners.TestNGListener - ✅ TEST PASSED : runScenario (2575ms)
+2026-03-12 12:28:17.381 [main] INFO  com.galaxyai.listeners.TestNGListener - ▶ TEST START  : runScenario
+2026-03-12 12:28:17.382 [main] INFO  com.galaxyai.hooks.Hooks - ===== SCENARIO START: [Verify AI model "Gemini" is displayed in the model carousel] =====
+2026-03-12 12:28:17.382 [main] INFO  com.galaxyai.framework.driver.DriverManager - Initialising chrome driver (headless=false)
+2026-03-12 12:28:17.384 [main] INFO  io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 145.0.7632.117 (resolved driver for Chrome 145)
+2026-03-12 12:28:17.385 [main] INFO  io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as /Users/vishalagarwal/.cache/selenium/chromedriver/mac-arm64/145.0.7632.117/chromedriver
+2026-03-12 12:28:18.325 [main] INFO  com.galaxyai.framework.driver.DriverManager - chrome driver initialised successfully on thread: main
+2026-03-12 12:28:18.326 [main] INFO  com.galaxyai.pages.HomePage - Opening Galaxy.ai homepage
+2026-03-12 12:28:18.326 [main] INFO  com.galaxyai.pages.HomePage - Navigating to: https://galaxy.ai/
+2026-03-12 12:28:19.480 [main] INFO  com.galaxyai.pages.HomePage - Page title: 'Galaxy.ai - The #1 All-in-One AI Platform'
+2026-03-12 12:28:19.481 [main] INFO  com.galaxyai.pages.HomePage - Checking model 'Gemini' in carousel
+2026-03-12 12:28:19.913 [main] INFO  com.galaxyai.hooks.Hooks - ===== SCENARIO PASSED: [Verify AI model "Gemini" is displayed in the model carousel] =====
+2026-03-12 12:28:20.002 [main] INFO  com.galaxyai.framework.driver.DriverManager - WebDriver quit and removed from ThreadLocal on thread: main
+2026-03-12 12:28:20.002 [main] INFO  com.galaxyai.listeners.TestNGListener - ✅ TEST PASSED : runScenario (2621ms)
+2026-03-12 12:28:20.002 [main] INFO  com.galaxyai.listeners.TestNGListener - ▶ TEST START  : runScenario
+2026-03-12 12:28:20.004 [main] INFO  com.galaxyai.hooks.Hooks - ===== SCENARIO START: [Verify AI model "DeepSeek" is displayed in the model carousel] =====
+2026-03-12 12:28:20.004 [main] INFO  com.galaxyai.framework.driver.DriverManager - Initialising chrome driver (headless=false)
+2026-03-12 12:28:20.006 [main] INFO  io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 145.0.7632.117 (resolved driver for Chrome 145)
+2026-03-12 12:28:20.007 [main] INFO  io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as /Users/vishalagarwal/.cache/selenium/chromedriver/mac-arm64/145.0.7632.117/chromedriver
+2026-03-12 12:28:20.566 [main] INFO  com.galaxyai.framework.driver.DriverManager - chrome driver initialised successfully on thread: main
+2026-03-12 12:28:20.567 [main] INFO  com.galaxyai.pages.HomePage - Opening Galaxy.ai homepage
+2026-03-12 12:28:20.567 [main] INFO  com.galaxyai.pages.HomePage - Navigating to: https://galaxy.ai/
+2026-03-12 12:28:21.476 [main] INFO  com.galaxyai.pages.HomePage - Page title: 'Galaxy.ai - The #1 All-in-One AI Platform'
+2026-03-12 12:28:21.476 [main] INFO  com.galaxyai.pages.HomePage - Checking model 'DeepSeek' in carousel
+2026-03-12 12:28:22.112 [main] WARN  com.galaxyai.hooks.Hooks - Step FAILED in scenario: [Verify AI model "DeepSeek" is displayed in the model carousel] - capturing screenshot
+2026-03-12 12:28:22.391 [main] ERROR com.galaxyai.hooks.Hooks - ===== SCENARIO FAILED: [Verify AI model "DeepSeek" is displayed in the model carousel] =====
+2026-03-12 12:28:22.615 [main] INFO  com.galaxyai.framework.driver.DriverManager - WebDriver quit and removed from ThreadLocal on thread: main
+2026-03-12 12:28:22.616 [main] ERROR com.galaxyai.listeners.TestNGListener - ❌ TEST FAILED : runScenario (2613ms)
+2026-03-12 12:28:22.616 [main] ERROR com.galaxyai.listeners.TestNGListener -    Cause: Model 'DeepSeek' was not found in the AI model carousel. expected [true] but found [false]
+2026-03-12 12:28:22.616 [main] INFO  com.galaxyai.listeners.TestNGListener - ▶ TEST START  : runScenario
+2026-03-12 12:28:22.617 [main] INFO  com.galaxyai.hooks.Hooks - ===== SCENARIO START: [Verify AI model "Flux" is displayed in the model carousel] =====
+2026-03-12 12:28:22.617 [main] INFO  com.galaxyai.framework.driver.DriverManager - Initialising chrome driver (headless=false)
+2026-03-12 12:28:22.620 [main] INFO  io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 145.0.7632.117 (resolved driver for Chrome 145)
+2026-03-12 12:28:22.621 [main] INFO  io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as /Users/vishalagarwal/.cache/selenium/chromedriver/mac-arm64/145.0.7632.117/chromedriver
+2026-03-12 12:28:22.999 [main] INFO  com.galaxyai.framework.driver.DriverManager - chrome driver initialised successfully on thread: main
+2026-03-12 12:28:23.000 [main] INFO  com.galaxyai.pages.HomePage - Opening Galaxy.ai homepage
+2026-03-12 12:28:23.000 [main] INFO  com.galaxyai.pages.HomePage - Navigating to: https://galaxy.ai/
+2026-03-12 12:28:24.311 [main] INFO  com.galaxyai.pages.HomePage - Page title: 'Galaxy.ai - The #1 All-in-One AI Platform'
+2026-03-12 12:28:24.311 [main] INFO  com.galaxyai.pages.HomePage - Checking model 'Flux' in carousel
+2026-03-12 12:28:25.044 [main] INFO  com.galaxyai.hooks.Hooks - ===== SCENARIO PASSED: [Verify AI model "Flux" is displayed in the model carousel] =====
+2026-03-12 12:28:25.138 [main] INFO  com.galaxyai.framework.driver.DriverManager - WebDriver quit and removed from ThreadLocal on thread: main
+2026-03-12 12:28:25.139 [main] INFO  com.galaxyai.listeners.TestNGListener - ✅ TEST PASSED : runScenario (2523ms)
+2026-03-12 12:28:25.139 [main] INFO  com.galaxyai.listeners.TestNGListener - ▶ TEST START  : runScenario
+2026-03-12 12:28:25.140 [main] INFO  com.galaxyai.hooks.Hooks - ===== SCENARIO START: [Verify the "Latest AI Features" section heading is present] =====
+2026-03-12 12:28:25.140 [main] INFO  com.galaxyai.framework.driver.DriverManager - Initialising chrome driver (headless=false)
+2026-03-12 12:28:25.142 [main] INFO  io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 145.0.7632.117 (resolved driver for Chrome 145)
+2026-03-12 12:28:25.143 [main] INFO  io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as /Users/vishalagarwal/.cache/selenium/chromedriver/mac-arm64/145.0.7632.117/chromedriver
+2026-03-12 12:28:25.727 [main] INFO  com.galaxyai.framework.driver.DriverManager - chrome driver initialised successfully on thread: main
+2026-03-12 12:28:25.728 [main] INFO  com.galaxyai.pages.HomePage - Opening Galaxy.ai homepage
+2026-03-12 12:28:25.728 [main] INFO  com.galaxyai.pages.HomePage - Navigating to: https://galaxy.ai/
+2026-03-12 12:28:55.735 [main] WARN  com.galaxyai.hooks.Hooks - Step FAILED in scenario: [Verify the "Latest AI Features" section heading is present] - capturing screenshot
+2026-03-12 12:28:55.992 [main] ERROR com.galaxyai.hooks.Hooks - ===== SCENARIO FAILED: [Verify the "Latest AI Features" section heading is present] =====
+2026-03-12 12:28:56.215 [main] INFO  com.galaxyai.framework.driver.DriverManager - WebDriver quit and removed from ThreadLocal on thread: main
+2026-03-12 12:28:56.216 [main] ERROR com.galaxyai.listeners.TestNGListener - ❌ TEST FAILED : runScenario (31077ms)
+2026-03-12 12:28:56.216 [main] ERROR com.galaxyai.listeners.TestNGListener -    Cause: timeout: Timed out receiving message from renderer: 29.618
+  (Session info: chrome=145.0.7632.160)
+Build info: version: '4.18.1', revision: 'b1d3319b48'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.3.1', java.version: '25.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [aa031bfe4397dbd6246407a0171bdda6, get {url=https://galaxy.ai/}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 145.0.7632.160, chrome: {chromedriverVersion: 145.0.7632.117 (de4e5d6e13b..., userDataDir: /var/folders/2x/md4bg_rx6_1...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51121}, goog:processID: 67730, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: mac, proxy: Proxy(), se:cdp: ws://localhost:51121/devtoo..., se:cdpVersion: 145.0.7632.160, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: aa031bfe4397dbd6246407a0171bdda6
+2026-03-12 12:28:56.217 [main] INFO  com.galaxyai.listeners.TestNGListener - ▶ TEST START  : runScenario
+2026-03-12 12:28:56.218 [main] INFO  com.galaxyai.hooks.Hooks - ===== SCENARIO START: [Verify model count - more than 5 models shown] =====
+2026-03-12 12:28:56.218 [main] INFO  com.galaxyai.framework.driver.DriverManager - Initialising chrome driver (headless=false)
+2026-03-12 12:28:56.220 [main] INFO  io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 145.0.7632.117 (resolved driver for Chrome 145)
+2026-03-12 12:28:56.221 [main] INFO  io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as /Users/vishalagarwal/.cache/selenium/chromedriver/mac-arm64/145.0.7632.117/chromedriver
+2026-03-12 12:28:56.757 [main] INFO  com.galaxyai.framework.driver.DriverManager - chrome driver initialised successfully on thread: main
+2026-03-12 12:28:56.758 [main] INFO  com.galaxyai.pages.HomePage - Opening Galaxy.ai homepage
+2026-03-12 12:28:56.758 [main] INFO  com.galaxyai.pages.HomePage - Navigating to: https://galaxy.ai/
+2026-03-12 12:28:57.862 [main] INFO  com.galaxyai.pages.HomePage - Page title: 'Galaxy.ai - The #1 All-in-One AI Platform'
+2026-03-12 12:28:58.341 [main] INFO  com.galaxyai.hooks.Hooks - ===== SCENARIO PASSED: [Verify model count - more than 5 models shown] =====
+2026-03-12 12:28:58.433 [main] INFO  com.galaxyai.framework.driver.DriverManager - WebDriver quit and removed from ThreadLocal on thread: main
+2026-03-12 12:28:58.433 [main] INFO  com.galaxyai.listeners.TestNGListener - ✅ TEST PASSED : runScenario (2216ms)
+2026-03-12 12:28:58.433 [main] INFO  com.galaxyai.listeners.TestNGListener - ▶ TEST START  : runScenario
+2026-03-12 12:28:58.435 [main] INFO  com.galaxyai.hooks.Hooks - ===== SCENARIO START: [Verify footer brand tagline text] =====
+2026-03-12 12:28:58.435 [main] INFO  com.galaxyai.framework.driver.DriverManager - Initialising chrome driver (headless=false)
+2026-03-12 12:28:58.437 [main] INFO  io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 145.0.7632.117 (resolved driver for Chrome 145)
+2026-03-12 12:28:58.438 [main] INFO  io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as /Users/vishalagarwal/.cache/selenium/chromedriver/mac-arm64/145.0.7632.117/chromedriver
+2026-03-12 12:28:59.118 [main] INFO  com.galaxyai.framework.driver.DriverManager - chrome driver initialised successfully on thread: main
+2026-03-12 12:28:59.119 [main] INFO  com.galaxyai.pages.HomePage - Opening Galaxy.ai homepage
+2026-03-12 12:28:59.119 [main] INFO  com.galaxyai.pages.HomePage - Navigating to: https://galaxy.ai/
+2026-03-12 12:29:00.308 [main] INFO  com.galaxyai.pages.HomePage - Page title: 'Galaxy.ai - The #1 All-in-One AI Platform'
+2026-03-12 12:29:00.740 [main] INFO  com.galaxyai.hooks.Hooks - ===== SCENARIO PASSED: [Verify footer brand tagline text] =====
+2026-03-12 12:29:00.831 [main] INFO  com.galaxyai.framework.driver.DriverManager - WebDriver quit and removed from ThreadLocal on thread: main
+2026-03-12 12:29:00.832 [main] INFO  com.galaxyai.listeners.TestNGListener - ✅ TEST PASSED : runScenario (2399ms)
+2026-03-12 12:29:00.832 [main] INFO  com.galaxyai.listeners.TestNGListener - ▶ TEST START  : runScenario
+2026-03-12 12:29:00.833 [main] INFO  com.galaxyai.hooks.Hooks - ===== SCENARIO START: [Verify social media link "LinkedIn" is present in the footer] =====
+2026-03-12 12:29:00.833 [main] INFO  com.galaxyai.framework.driver.DriverManager - Initialising chrome driver (headless=false)
+2026-03-12 12:29:00.835 [main] INFO  io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 145.0.7632.117 (resolved driver for Chrome 145)
+2026-03-12 12:29:00.836 [main] INFO  io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as /Users/vishalagarwal/.cache/selenium/chromedriver/mac-arm64/145.0.7632.117/chromedriver
+2026-03-12 12:29:01.302 [main] INFO  com.galaxyai.framework.driver.DriverManager - chrome driver initialised successfully on thread: main
+2026-03-12 12:29:01.303 [main] INFO  com.galaxyai.pages.HomePage - Opening Galaxy.ai homepage
+2026-03-12 12:29:01.303 [main] INFO  com.galaxyai.pages.HomePage - Navigating to: https://galaxy.ai/
+2026-03-12 12:29:02.314 [main] INFO  com.galaxyai.pages.HomePage - Page title: 'Galaxy.ai - The #1 All-in-One AI Platform'
+2026-03-12 12:29:02.315 [main] INFO  com.galaxyai.pages.HomePage - Checking footer link containing: https://www.linkedin.com/company/galaxyai
+2026-03-12 12:29:02.747 [main] DEBUG com.galaxyai.pages.HomePage - isDisplayed(By.cssSelector: footer a[href*='linkedin.com']) => true
+2026-03-12 12:29:02.748 [main] INFO  com.galaxyai.hooks.Hooks - ===== SCENARIO PASSED: [Verify social media link "LinkedIn" is present in the footer] =====
+2026-03-12 12:29:02.840 [main] INFO  com.galaxyai.framework.driver.DriverManager - WebDriver quit and removed from ThreadLocal on thread: main
+2026-03-12 12:29:02.840 [main] INFO  com.galaxyai.listeners.TestNGListener - ✅ TEST PASSED : runScenario (2008ms)
+2026-03-12 12:29:02.840 [main] INFO  com.galaxyai.listeners.TestNGListener - ▶ TEST START  : runScenario
+2026-03-12 12:29:02.841 [main] INFO  com.galaxyai.hooks.Hooks - ===== SCENARIO START: [Verify social media link "YouTube" is present in the footer] =====
+2026-03-12 12:29:02.841 [main] INFO  com.galaxyai.framework.driver.DriverManager - Initialising chrome driver (headless=false)
+2026-03-12 12:29:02.843 [main] INFO  io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 145.0.7632.117 (resolved driver for Chrome 145)
+2026-03-12 12:29:02.844 [main] INFO  io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as /Users/vishalagarwal/.cache/selenium/chromedriver/mac-arm64/145.0.7632.117/chromedriver
+2026-03-12 12:29:03.310 [main] INFO  com.galaxyai.framework.driver.DriverManager - chrome driver initialised successfully on thread: main
+2026-03-12 12:29:03.311 [main] INFO  com.galaxyai.pages.HomePage - Opening Galaxy.ai homepage
+2026-03-12 12:29:03.311 [main] INFO  com.galaxyai.pages.HomePage - Navigating to: https://galaxy.ai/
+2026-03-12 12:29:04.158 [main] INFO  com.galaxyai.pages.HomePage - Page title: 'Galaxy.ai - The #1 All-in-One AI Platform'
+2026-03-12 12:29:04.158 [main] INFO  com.galaxyai.pages.HomePage - Checking footer link containing: https://www.youtube.com/@Galaxy-dot-ai
+2026-03-12 12:29:04.554 [main] DEBUG com.galaxyai.pages.HomePage - isDisplayed(By.cssSelector: footer a[href*='youtube.com']) => true
+2026-03-12 12:29:04.554 [main] INFO  com.galaxyai.hooks.Hooks - ===== SCENARIO PASSED: [Verify social media link "YouTube" is present in the footer] =====
+2026-03-12 12:29:04.649 [main] INFO  com.galaxyai.framework.driver.DriverManager - WebDriver quit and removed from ThreadLocal on thread: main
+2026-03-12 12:29:04.649 [main] INFO  com.galaxyai.listeners.TestNGListener - ✅ TEST PASSED : runScenario (1809ms)
+2026-03-12 12:29:04.649 [main] INFO  com.galaxyai.listeners.TestNGListener - ▶ TEST START  : runScenario
+2026-03-12 12:29:04.651 [main] INFO  com.galaxyai.hooks.Hooks - ===== SCENARIO START: [Verify social media link "Twitter" is present in the footer] =====
+2026-03-12 12:29:04.651 [main] INFO  com.galaxyai.framework.driver.DriverManager - Initialising chrome driver (headless=false)
+2026-03-12 12:29:04.652 [main] INFO  io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 145.0.7632.117 (resolved driver for Chrome 145)
+2026-03-12 12:29:04.654 [main] INFO  io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as /Users/vishalagarwal/.cache/selenium/chromedriver/mac-arm64/145.0.7632.117/chromedriver
+2026-03-12 12:29:05.193 [main] INFO  com.galaxyai.framework.driver.DriverManager - chrome driver initialised successfully on thread: main
+2026-03-12 12:29:05.194 [main] INFO  com.galaxyai.pages.HomePage - Opening Galaxy.ai homepage
+2026-03-12 12:29:05.194 [main] INFO  com.galaxyai.pages.HomePage - Navigating to: https://galaxy.ai/
+2026-03-12 12:29:06.109 [main] INFO  com.galaxyai.pages.HomePage - Page title: 'Galaxy.ai - The #1 All-in-One AI Platform'
+2026-03-12 12:29:06.110 [main] INFO  com.galaxyai.pages.HomePage - Checking footer link containing: https://x.com/GalaxyAI__
+2026-03-12 12:29:06.526 [main] DEBUG com.galaxyai.pages.HomePage - isDisplayed(By.cssSelector: footer a[href*='x.com']) => true
+2026-03-12 12:29:06.527 [main] INFO  com.galaxyai.hooks.Hooks - ===== SCENARIO PASSED: [Verify social media link "Twitter" is present in the footer] =====
+2026-03-12 12:29:06.615 [main] INFO  com.galaxyai.framework.driver.DriverManager - WebDriver quit and removed from ThreadLocal on thread: main
+2026-03-12 12:29:06.615 [main] INFO  com.galaxyai.listeners.TestNGListener - ✅ TEST PASSED : runScenario (1966ms)
+2026-03-12 12:29:06.615 [main] INFO  com.galaxyai.listeners.TestNGListener - ▶ TEST START  : runScenario
+2026-03-12 12:29:06.616 [main] INFO  com.galaxyai.hooks.Hooks - ===== SCENARIO START: [Verify social media link "Facebook" is present in the footer] =====
+2026-03-12 12:29:06.616 [main] INFO  com.galaxyai.framework.driver.DriverManager - Initialising chrome driver (headless=false)
+2026-03-12 12:29:06.618 [main] INFO  io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 145.0.7632.117 (resolved driver for Chrome 145)
+2026-03-12 12:29:06.619 [main] INFO  io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as /Users/vishalagarwal/.cache/selenium/chromedriver/mac-arm64/145.0.7632.117/chromedriver
+2026-03-12 12:29:07.077 [main] INFO  com.galaxyai.framework.driver.DriverManager - chrome driver initialised successfully on thread: main
+2026-03-12 12:29:07.078 [main] INFO  com.galaxyai.pages.HomePage - Opening Galaxy.ai homepage
+2026-03-12 12:29:07.078 [main] INFO  com.galaxyai.pages.HomePage - Navigating to: https://galaxy.ai/
+2026-03-12 12:29:10.227 [main] INFO  com.galaxyai.pages.HomePage - Page title: 'Galaxy.ai - The #1 All-in-One AI Platform'
+2026-03-12 12:29:10.228 [main] INFO  com.galaxyai.pages.HomePage - Checking footer link containing: https://www.facebook.com/GalaxyAI
+2026-03-12 12:29:10.242 [main] DEBUG com.galaxyai.pages.HomePage - isDisplayed(By.cssSelector: footer a[href*='facebook.com']) => true
+2026-03-12 12:29:10.242 [main] INFO  com.galaxyai.hooks.Hooks - ===== SCENARIO PASSED: [Verify social media link "Facebook" is present in the footer] =====
+2026-03-12 12:29:10.338 [main] INFO  com.galaxyai.framework.driver.DriverManager - WebDriver quit and removed from ThreadLocal on thread: main
+2026-03-12 12:29:10.339 [main] INFO  com.galaxyai.listeners.TestNGListener - ✅ TEST PASSED : runScenario (3724ms)
+2026-03-12 12:29:10.339 [main] INFO  com.galaxyai.listeners.TestNGListener - ▶ TEST START  : runScenario
+2026-03-12 12:29:10.340 [main] INFO  com.galaxyai.hooks.Hooks - ===== SCENARIO START: [Verify Galaxy.ai logo is visible in the footer] =====
+2026-03-12 12:29:10.340 [main] INFO  com.galaxyai.framework.driver.DriverManager - Initialising chrome driver (headless=false)
+2026-03-12 12:29:10.341 [main] INFO  io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 145.0.7632.117 (resolved driver for Chrome 145)
+2026-03-12 12:29:10.342 [main] INFO  io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as /Users/vishalagarwal/.cache/selenium/chromedriver/mac-arm64/145.0.7632.117/chromedriver
+2026-03-12 12:29:10.903 [main] INFO  com.galaxyai.framework.driver.DriverManager - chrome driver initialised successfully on thread: main
+2026-03-12 12:29:10.903 [main] INFO  com.galaxyai.pages.HomePage - Opening Galaxy.ai homepage
+2026-03-12 12:29:10.903 [main] INFO  com.galaxyai.pages.HomePage - Navigating to: https://galaxy.ai/
+2026-03-12 12:29:11.933 [main] INFO  com.galaxyai.pages.HomePage - Page title: 'Galaxy.ai - The #1 All-in-One AI Platform'
+2026-03-12 12:29:12.406 [main] INFO  com.galaxyai.hooks.Hooks - ===== SCENARIO PASSED: [Verify Galaxy.ai logo is visible in the footer] =====
+2026-03-12 12:29:12.495 [main] INFO  com.galaxyai.framework.driver.DriverManager - WebDriver quit and removed from ThreadLocal on thread: main
+2026-03-12 12:29:12.495 [main] INFO  com.galaxyai.listeners.TestNGListener - ✅ TEST PASSED : runScenario (2156ms)
+2026-03-12 12:29:12.495 [main] INFO  com.galaxyai.listeners.TestNGListener - ▶ TEST START  : runScenario
+2026-03-12 12:29:12.496 [main] INFO  com.galaxyai.hooks.Hooks - ===== SCENARIO START: [Verify canonical URL meta tag] =====
+2026-03-12 12:29:12.496 [main] INFO  com.galaxyai.framework.driver.DriverManager - Initialising chrome driver (headless=false)
+2026-03-12 12:29:12.498 [main] INFO  io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 145.0.7632.117 (resolved driver for Chrome 145)
+2026-03-12 12:29:12.499 [main] INFO  io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as /Users/vishalagarwal/.cache/selenium/chromedriver/mac-arm64/145.0.7632.117/chromedriver
+2026-03-12 12:29:12.866 [main] INFO  com.galaxyai.framework.driver.DriverManager - chrome driver initialised successfully on thread: main
+2026-03-12 12:29:12.866 [main] INFO  com.galaxyai.pages.HomePage - Opening Galaxy.ai homepage
+2026-03-12 12:29:12.866 [main] INFO  com.galaxyai.pages.HomePage - Navigating to: https://galaxy.ai/
+2026-03-12 12:29:16.326 [main] INFO  com.galaxyai.pages.HomePage - Page title: 'Galaxy.ai - The #1 All-in-One AI Platform'
+2026-03-12 12:29:16.331 [main] INFO  com.galaxyai.hooks.Hooks - ===== SCENARIO PASSED: [Verify canonical URL meta tag] =====
+2026-03-12 12:29:16.424 [main] INFO  com.galaxyai.framework.driver.DriverManager - WebDriver quit and removed from ThreadLocal on thread: main
+2026-03-12 12:29:16.424 [main] INFO  com.galaxyai.listeners.TestNGListener - ✅ TEST PASSED : runScenario (3929ms)
+2026-03-12 12:29:16.425 [main] INFO  com.galaxyai.listeners.TestNGListener - ▶ TEST START  : runScenario
+2026-03-12 12:29:16.426 [main] INFO  com.galaxyai.hooks.Hooks - ===== SCENARIO START: [Verify Open Graph title meta tag] =====
+2026-03-12 12:29:16.426 [main] INFO  com.galaxyai.framework.driver.DriverManager - Initialising chrome driver (headless=false)
+2026-03-12 12:29:16.428 [main] INFO  io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 145.0.7632.117 (resolved driver for Chrome 145)
+2026-03-12 12:29:16.429 [main] INFO  io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as /Users/vishalagarwal/.cache/selenium/chromedriver/mac-arm64/145.0.7632.117/chromedriver
+2026-03-12 12:29:17.022 [main] INFO  com.galaxyai.framework.driver.DriverManager - chrome driver initialised successfully on thread: main
+2026-03-12 12:29:17.023 [main] INFO  com.galaxyai.pages.HomePage - Opening Galaxy.ai homepage
+2026-03-12 12:29:17.023 [main] INFO  com.galaxyai.pages.HomePage - Navigating to: https://galaxy.ai/
+2026-03-12 12:29:18.236 [main] INFO  com.galaxyai.pages.HomePage - Page title: 'Galaxy.ai - The #1 All-in-One AI Platform'
+2026-03-12 12:29:18.239 [main] INFO  com.galaxyai.hooks.Hooks - ===== SCENARIO PASSED: [Verify Open Graph title meta tag] =====
+2026-03-12 12:29:18.330 [main] INFO  com.galaxyai.framework.driver.DriverManager - WebDriver quit and removed from ThreadLocal on thread: main
+2026-03-12 12:29:18.330 [main] INFO  com.galaxyai.listeners.TestNGListener - ✅ TEST PASSED : runScenario (1905ms)
+2026-03-12 12:29:18.330 [main] INFO  com.galaxyai.listeners.TestNGListener - ▶ TEST START  : runScenario
+2026-03-12 12:29:18.331 [main] INFO  com.galaxyai.hooks.Hooks - ===== SCENARIO START: [Verify Open Graph description meta tag] =====
+2026-03-12 12:29:18.331 [main] INFO  com.galaxyai.framework.driver.DriverManager - Initialising chrome driver (headless=false)
+2026-03-12 12:29:18.333 [main] INFO  io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 145.0.7632.117 (resolved driver for Chrome 145)
+2026-03-12 12:29:18.334 [main] INFO  io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as /Users/vishalagarwal/.cache/selenium/chromedriver/mac-arm64/145.0.7632.117/chromedriver
+2026-03-12 12:29:18.813 [main] INFO  com.galaxyai.framework.driver.DriverManager - chrome driver initialised successfully on thread: main
+2026-03-12 12:29:18.814 [main] INFO  com.galaxyai.pages.HomePage - Opening Galaxy.ai homepage
+2026-03-12 12:29:18.814 [main] INFO  com.galaxyai.pages.HomePage - Navigating to: https://galaxy.ai/
+2026-03-12 12:29:20.013 [main] INFO  com.galaxyai.pages.HomePage - Page title: 'Galaxy.ai - The #1 All-in-One AI Platform'
+2026-03-12 12:29:20.017 [main] INFO  com.galaxyai.hooks.Hooks - ===== SCENARIO PASSED: [Verify Open Graph description meta tag] =====
+2026-03-12 12:29:20.106 [main] INFO  com.galaxyai.framework.driver.DriverManager - WebDriver quit and removed from ThreadLocal on thread: main
+2026-03-12 12:29:20.107 [main] INFO  com.galaxyai.listeners.TestNGListener - ✅ TEST PASSED : runScenario (1777ms)
+2026-03-12 12:29:20.107 [main] INFO  com.galaxyai.listeners.TestNGListener - ▶ TEST START  : runScenario
+2026-03-12 12:29:20.108 [main] INFO  com.galaxyai.hooks.Hooks - ===== SCENARIO START: [Verify Twitter card meta tag is set to "summary_large_image"] =====
+2026-03-12 12:29:20.108 [main] INFO  com.galaxyai.framework.driver.DriverManager - Initialising chrome driver (headless=false)
+2026-03-12 12:29:20.110 [main] INFO  io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 145.0.7632.117 (resolved driver for Chrome 145)
+2026-03-12 12:29:20.111 [main] INFO  io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as /Users/vishalagarwal/.cache/selenium/chromedriver/mac-arm64/145.0.7632.117/chromedriver
+2026-03-12 12:29:20.695 [main] INFO  com.galaxyai.framework.driver.DriverManager - chrome driver initialised successfully on thread: main
+2026-03-12 12:29:20.695 [main] INFO  com.galaxyai.pages.HomePage - Opening Galaxy.ai homepage
+2026-03-12 12:29:20.695 [main] INFO  com.galaxyai.pages.HomePage - Navigating to: https://galaxy.ai/
+2026-03-12 12:29:22.116 [main] INFO  com.galaxyai.pages.HomePage - Page title: 'Galaxy.ai - The #1 All-in-One AI Platform'
+2026-03-12 12:29:22.127 [main] INFO  com.galaxyai.hooks.Hooks - ===== SCENARIO PASSED: [Verify Twitter card meta tag is set to "summary_large_image"] =====
+2026-03-12 12:29:22.215 [main] INFO  com.galaxyai.framework.driver.DriverManager - WebDriver quit and removed from ThreadLocal on thread: main
+2026-03-12 12:29:22.215 [main] INFO  com.galaxyai.listeners.TestNGListener - ✅ TEST PASSED : runScenario (2108ms)
+2026-03-12 12:29:22.215 [main] INFO  com.galaxyai.listeners.TestNGListener - ▶ TEST START  : runScenario
+2026-03-12 12:29:22.216 [main] INFO  com.galaxyai.hooks.Hooks - ===== SCENARIO START: [Verify meta description is present and informative] =====
+2026-03-12 12:29:22.216 [main] INFO  com.galaxyai.framework.driver.DriverManager - Initialising chrome driver (headless=false)
+2026-03-12 12:29:22.218 [main] INFO  io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 145.0.7632.117 (resolved driver for Chrome 145)
+2026-03-12 12:29:22.219 [main] INFO  io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as /Users/vishalagarwal/.cache/selenium/chromedriver/mac-arm64/145.0.7632.117/chromedriver
+2026-03-12 12:29:22.685 [main] INFO  com.galaxyai.framework.driver.DriverManager - chrome driver initialised successfully on thread: main
+2026-03-12 12:29:22.686 [main] INFO  com.galaxyai.pages.HomePage - Opening Galaxy.ai homepage
+2026-03-12 12:29:22.686 [main] INFO  com.galaxyai.pages.HomePage - Navigating to: https://galaxy.ai/
+2026-03-12 12:29:24.059 [main] INFO  com.galaxyai.pages.HomePage - Page title: 'Galaxy.ai - The #1 All-in-One AI Platform'
+2026-03-12 12:29:24.065 [main] INFO  com.galaxyai.hooks.Hooks - ===== SCENARIO PASSED: [Verify meta description is present and informative] =====
+2026-03-12 12:29:24.149 [main] INFO  com.galaxyai.framework.driver.DriverManager - WebDriver quit and removed from ThreadLocal on thread: main
+2026-03-12 12:29:24.149 [main] INFO  com.galaxyai.listeners.TestNGListener - ✅ TEST PASSED : runScenario (1934ms)
+2026-03-12 12:29:24.269 [main] INFO  com.galaxyai.listeners.TestNGListener - ── Test Context FINISH: Galaxy.ai Automation Tests | Passed=20 Failed=3 Skipped=0
+2026-03-12 12:29:29.292 [main] INFO  com.galaxyai.listeners.TestNGListener - ╔══════════════════════════════════════════════════════╗
+2026-03-12 12:29:29.292 [main] INFO  com.galaxyai.listeners.TestNGListener -   SUITE FINISHED: Galaxy.ai Cucumber-TestNG Suite
+2026-03-12 12:29:29.292 [main] INFO  com.galaxyai.listeners.TestNGListener - ╚══════════════════════════════════════════════════════╝
+2026-03-12 12:31:37.959 [main] INFO  com.galaxyai.listeners.TestNGListener - ╔══════════════════════════════════════════════════════╗
+2026-03-12 12:31:37.963 [main] INFO  com.galaxyai.listeners.TestNGListener -   SUITE STARTED: Galaxy.ai Cucumber-TestNG Suite
+2026-03-12 12:31:37.963 [main] INFO  com.galaxyai.listeners.TestNGListener - ╚══════════════════════════════════════════════════════╝
+2026-03-12 12:31:37.964 [main] INFO  com.galaxyai.listeners.TestNGListener - ── Test Context START: Galaxy.ai Automation Tests
+2026-03-12 12:31:38.133 [main] INFO  com.galaxyai.listeners.TestNGListener - ▶ TEST START  : runScenario
+2026-03-12 12:31:38.185 [main] INFO  com.galaxyai.hooks.Hooks - ===== SCENARIO START: [Verify the browser page title matches expected value] =====
+2026-03-12 12:31:38.187 [main] INFO  com.galaxyai.framework.config.ConfigReader - config.properties loaded successfully
+2026-03-12 12:31:38.187 [main] INFO  com.galaxyai.framework.driver.DriverManager - Initialising chrome driver (headless=false)
+2026-03-12 12:31:38.308 [main] INFO  io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 145.0.7632.117 (resolved driver for Chrome 145)
+2026-03-12 12:31:38.315 [main] INFO  io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as /Users/vishalagarwal/.cache/selenium/chromedriver/mac-arm64/145.0.7632.117/chromedriver
+2026-03-12 12:31:38.988 [main] INFO  com.galaxyai.framework.driver.DriverManager - chrome driver initialised successfully on thread: main
+2026-03-12 12:31:38.998 [main] INFO  com.galaxyai.pages.HomePage - Opening Galaxy.ai homepage
+2026-03-12 12:31:38.998 [main] INFO  com.galaxyai.pages.HomePage - Navigating to: https://galaxy.ai/
+2026-03-12 12:31:41.365 [main] INFO  com.galaxyai.pages.HomePage - Page title: 'Galaxy.ai - The #1 All-in-One AI Platform'
+2026-03-12 12:31:41.370 [main] INFO  com.galaxyai.pages.HomePage - Page title: 'Galaxy.ai - The #1 All-in-One AI Platform'
+2026-03-12 12:31:41.372 [main] INFO  com.galaxyai.hooks.Hooks - ===== SCENARIO PASSED: [Verify the browser page title matches expected value] =====
+2026-03-12 12:31:41.463 [main] INFO  com.galaxyai.framework.driver.DriverManager - WebDriver quit and removed from ThreadLocal on thread: main
+2026-03-12 12:31:41.465 [main] INFO  com.galaxyai.listeners.TestNGListener - ✅ TEST PASSED : runScenario (3332ms)
+2026-03-12 12:31:41.465 [main] INFO  com.galaxyai.listeners.TestNGListener - ▶ TEST START  : runScenario
+2026-03-12 12:31:41.469 [main] INFO  com.galaxyai.hooks.Hooks - ===== SCENARIO START: [Verify "Get started for free" button is visible] =====
+2026-03-12 12:31:41.469 [main] INFO  com.galaxyai.framework.driver.DriverManager - Initialising chrome driver (headless=false)
+2026-03-12 12:31:41.472 [main] INFO  io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 145.0.7632.117 (resolved driver for Chrome 145)
+2026-03-12 12:31:41.474 [main] INFO  io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as /Users/vishalagarwal/.cache/selenium/chromedriver/mac-arm64/145.0.7632.117/chromedriver
+2026-03-12 12:31:41.964 [main] INFO  com.galaxyai.framework.driver.DriverManager - chrome driver initialised successfully on thread: main
+2026-03-12 12:31:41.965 [main] INFO  com.galaxyai.pages.HomePage - Opening Galaxy.ai homepage
+2026-03-12 12:31:41.965 [main] INFO  com.galaxyai.pages.HomePage - Navigating to: https://galaxy.ai/
+2026-03-12 12:31:44.365 [main] INFO  com.galaxyai.pages.HomePage - Page title: 'Galaxy.ai - The #1 All-in-One AI Platform'
+2026-03-12 12:31:44.368 [main] INFO  com.galaxyai.pages.HomePage - Checking 'Get started for free' button visibility
+2026-03-12 12:31:44.770 [main] INFO  com.galaxyai.hooks.Hooks - ===== SCENARIO PASSED: [Verify "Get started for free" button is visible] =====
+2026-03-12 12:31:44.860 [main] INFO  com.galaxyai.framework.driver.DriverManager - WebDriver quit and removed from ThreadLocal on thread: main
+2026-03-12 12:31:44.861 [main] INFO  com.galaxyai.listeners.TestNGListener - ✅ TEST PASSED : runScenario (3396ms)
+2026-03-12 12:31:44.861 [main] INFO  com.galaxyai.listeners.TestNGListener - ▶ TEST START  : runScenario
+2026-03-12 12:31:44.865 [main] INFO  com.galaxyai.hooks.Hooks - ===== SCENARIO START: [Verify the "Latest AI Features" section heading is present] =====
+2026-03-12 12:31:44.865 [main] INFO  com.galaxyai.framework.driver.DriverManager - Initialising chrome driver (headless=false)
+2026-03-12 12:31:44.868 [main] INFO  io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 145.0.7632.117 (resolved driver for Chrome 145)
+2026-03-12 12:31:44.870 [main] INFO  io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as /Users/vishalagarwal/.cache/selenium/chromedriver/mac-arm64/145.0.7632.117/chromedriver
+2026-03-12 12:31:45.393 [main] INFO  com.galaxyai.framework.driver.DriverManager - chrome driver initialised successfully on thread: main
+2026-03-12 12:31:45.394 [main] INFO  com.galaxyai.pages.HomePage - Opening Galaxy.ai homepage
+2026-03-12 12:31:45.394 [main] INFO  com.galaxyai.pages.HomePage - Navigating to: https://galaxy.ai/
+2026-03-12 12:31:46.327 [main] INFO  com.galaxyai.pages.HomePage - Page title: 'Galaxy.ai - The #1 All-in-One AI Platform'
+2026-03-12 12:31:47.960 [main] INFO  com.galaxyai.hooks.Hooks - ===== SCENARIO PASSED: [Verify the "Latest AI Features" section heading is present] =====
+2026-03-12 12:31:48.049 [main] INFO  com.galaxyai.framework.driver.DriverManager - WebDriver quit and removed from ThreadLocal on thread: main
+2026-03-12 12:31:48.050 [main] INFO  com.galaxyai.listeners.TestNGListener - ✅ TEST PASSED : runScenario (3188ms)
+2026-03-12 12:31:48.050 [main] INFO  com.galaxyai.listeners.TestNGListener - ▶ TEST START  : runScenario
+2026-03-12 12:31:48.052 [main] INFO  com.galaxyai.hooks.Hooks - ===== SCENARIO START: [Verify footer brand tagline text] =====
+2026-03-12 12:31:48.052 [main] INFO  com.galaxyai.framework.driver.DriverManager - Initialising chrome driver (headless=false)
+2026-03-12 12:31:48.056 [main] INFO  io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 145.0.7632.117 (resolved driver for Chrome 145)
+2026-03-12 12:31:48.058 [main] INFO  io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as /Users/vishalagarwal/.cache/selenium/chromedriver/mac-arm64/145.0.7632.117/chromedriver
+2026-03-12 12:31:49.070 [main] INFO  com.galaxyai.framework.driver.DriverManager - chrome driver initialised successfully on thread: main
+2026-03-12 12:31:49.070 [main] INFO  com.galaxyai.pages.HomePage - Opening Galaxy.ai homepage
+2026-03-12 12:31:49.070 [main] INFO  com.galaxyai.pages.HomePage - Navigating to: https://galaxy.ai/
+2026-03-12 12:32:19.080 [main] WARN  com.galaxyai.hooks.Hooks - Step FAILED in scenario: [Verify footer brand tagline text] - capturing screenshot
+2026-03-12 12:32:19.228 [main] ERROR com.galaxyai.hooks.Hooks - ===== SCENARIO FAILED: [Verify footer brand tagline text] =====
+2026-03-12 12:32:19.469 [main] INFO  com.galaxyai.framework.driver.DriverManager - WebDriver quit and removed from ThreadLocal on thread: main
+2026-03-12 12:32:19.470 [main] ERROR com.galaxyai.listeners.TestNGListener - ❌ TEST FAILED : runScenario (31420ms)
+2026-03-12 12:32:19.470 [main] ERROR com.galaxyai.listeners.TestNGListener -    Cause: timeout: Timed out receiving message from renderer: 29.830
+  (Session info: chrome=145.0.7632.160)
+Build info: version: '4.18.1', revision: 'b1d3319b48'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.3.1', java.version: '25.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [566fa012c5f7cb1fb448c0ee1bf4f451, get {url=https://galaxy.ai/}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 145.0.7632.160, chrome: {chromedriverVersion: 145.0.7632.117 (de4e5d6e13b..., userDataDir: /var/folders/2x/md4bg_rx6_1...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51572}, goog:processID: 68346, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: mac, proxy: Proxy(), se:cdp: ws://localhost:51572/devtoo..., se:cdpVersion: 145.0.7632.160, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 566fa012c5f7cb1fb448c0ee1bf4f451
+2026-03-12 12:32:19.473 [main] INFO  com.galaxyai.listeners.TestNGListener - ▶ TEST START  : runScenario
+2026-03-12 12:32:19.474 [main] INFO  com.galaxyai.hooks.Hooks - ===== SCENARIO START: [Verify canonical URL meta tag] =====
+2026-03-12 12:32:19.474 [main] INFO  com.galaxyai.framework.driver.DriverManager - Initialising chrome driver (headless=false)
+2026-03-12 12:32:19.480 [main] INFO  io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 145.0.7632.117 (resolved driver for Chrome 145)
+2026-03-12 12:32:19.484 [main] INFO  io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as /Users/vishalagarwal/.cache/selenium/chromedriver/mac-arm64/145.0.7632.117/chromedriver
+2026-03-12 12:32:20.045 [main] INFO  com.galaxyai.framework.driver.DriverManager - chrome driver initialised successfully on thread: main
+2026-03-12 12:32:20.046 [main] INFO  com.galaxyai.pages.HomePage - Opening Galaxy.ai homepage
+2026-03-12 12:32:20.046 [main] INFO  com.galaxyai.pages.HomePage - Navigating to: https://galaxy.ai/
+2026-03-12 12:32:22.535 [main] INFO  com.galaxyai.pages.HomePage - Page title: 'Galaxy.ai - The #1 All-in-One AI Platform'
+2026-03-12 12:32:22.539 [main] INFO  com.galaxyai.hooks.Hooks - ===== SCENARIO PASSED: [Verify canonical URL meta tag] =====
+2026-03-12 12:32:22.636 [main] INFO  com.galaxyai.framework.driver.DriverManager - WebDriver quit and removed from ThreadLocal on thread: main
+2026-03-12 12:32:22.636 [main] INFO  com.galaxyai.listeners.TestNGListener - ✅ TEST PASSED : runScenario (3164ms)
+2026-03-12 12:32:22.742 [main] INFO  com.galaxyai.listeners.TestNGListener - ── Test Context FINISH: Galaxy.ai Automation Tests | Passed=4 Failed=1 Skipped=0
+2026-03-12 12:32:27.756 [main] INFO  com.galaxyai.listeners.TestNGListener - ╔══════════════════════════════════════════════════════╗
+2026-03-12 12:32:27.756 [main] INFO  com.galaxyai.listeners.TestNGListener -   SUITE FINISHED: Galaxy.ai Cucumber-TestNG Suite
+2026-03-12 12:32:27.756 [main] INFO  com.galaxyai.listeners.TestNGListener - ╚══════════════════════════════════════════════════════╝
